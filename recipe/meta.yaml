@@ -3,7 +3,7 @@
 
 package:
   name: r-cghflasso
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 6e697959b35a3ceb2baa1542ef81f0335006a5a9c937f0173c6483979cb4302c
 
 build:
-  number: 1009
+  number: 1010
   noarch: generic
   rpaths:
     - lib/R/lib/
